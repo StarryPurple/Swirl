@@ -1,0 +1,98 @@
+[
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -o CMakeFiles/swirl_main.dir/main.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/main.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/main.cpp",
+  "output": "CMakeFiles/swirl_main.dir/main.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/concurrency/channel_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/concurrency/channel_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/concurrency/channel_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/concurrency/channel_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/array_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/array_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/array_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/array_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/list_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/list_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/list_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/list_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/queue_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/queue_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/queue_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/queue_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/unordered_map_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/unordered_map_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/unordered_map_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/unordered_map_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/unordered_set_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/unordered_set_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/unordered_set_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/unordered_set_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/container/vector_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/vector_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/container/vector_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/container/vector_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/memory/shared_ptr_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/memory/shared_ptr_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/memory/shared_ptr_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/memory/shared_ptr_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/extern/atlas",
+  "command": "/usr/bin/c++  -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/atlas_tests.dir/test/memory/unique_ptr_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/memory/unique_ptr_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/test/memory/unique_ptr_test.cpp",
+  "output": "extern/atlas/CMakeFiles/atlas_tests.dir/test/memory/unique_ptr_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/buffer_pool_manager_test.dir/disk/buffer_pool_manager_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/buffer_pool_manager_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/buffer_pool_manager_test.cpp",
+  "output": "test/CMakeFiles/buffer_pool_manager_test.dir/disk/buffer_pool_manager_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/disk_manager_test.dir/disk/disk_manager_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/disk_manager_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/disk_manager_test.cpp",
+  "output": "test/CMakeFiles/disk_manager_test.dir/disk/disk_manager_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/disk_scheduler_test.dir/disk/disk_scheduler_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/disk_scheduler_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/disk/disk_scheduler_test.cpp",
+  "output": "test/CMakeFiles/disk_scheduler_test.dir/disk/disk_scheduler_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/arc_replacer_test.dir/replacer/arc_replacer_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/replacer/arc_replacer_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/replacer/arc_replacer_test.cpp",
+  "output": "test/CMakeFiles/arc_replacer_test.dir/replacer/arc_replacer_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/lru_k_replacer_test.dir/replacer/lru_k_replacer_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/replacer/lru_k_replacer_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/replacer/lru_k_replacer_test.cpp",
+  "output": "test/CMakeFiles/lru_k_replacer_test.dir/replacer/lru_k_replacer_test.cpp.o"
+},
+{
+  "directory": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/build/test",
+  "command": "/usr/bin/c++ -DSWIRL_ENABLE_TEST -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/include -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern -I/home/starr/Projects/ACM-Class-2026-Spring/Swirl/extern/atlas/include/atlas/.. -g -std=c++20 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/bplustree_test.dir/storage/bplustree/bplustree_test.cpp.o -c /home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/storage/bplustree/bplustree_test.cpp",
+  "file": "/home/starr/Projects/ACM-Class-2026-Spring/Swirl/test/storage/bplustree/bplustree_test.cpp",
+  "output": "test/CMakeFiles/bplustree_test.dir/storage/bplustree/bplustree_test.cpp.o"
+}
+]
